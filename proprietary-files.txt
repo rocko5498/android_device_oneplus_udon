@@ -1531,10 +1531,10 @@ vendor/firmware/evautil64.b08|92211b58ff65abd044f8beb46eaf72843551767b
 vendor/firmware/evautil64.mdt|2c6dc89bf28832b3fe1112d3a4b4f3d93b0f3d63
 vendor/firmware/gmu_gen70000.bin|1ac8d9dd3d405f84c915a4562ff72d244e10bcbd
 
-# Fingerprint (service) - from salami 11.F.68
-odm/bin/hw/vendor.oplus.hardware.biometrics.fingerprint@2.1-service_uff|0ded362198f669f38239f52c3bc526eaf55aca12|249978d107a5e98f484b1b51f87bb098b7710789
-odm/etc/init/vendor.oplus.hardware.biometrics.fingerprint@2.1-service.rc|c9f6b44fe71d532f87475d3c6a601bd2b14fb2f8
-odm/etc/vintf/manifest/manifest_oplus_fingerprint_aidl_v2.xml|9dd836cdef719daf48d5bce7ff1fa5cfeeba78f2
+# Fingerprint (service) - from UDON
+odm/bin/hw/vendor.oplus.hardware.biometrics.fingerprint@2.1-service_uff
+odm/etc/init/vendor.oplus.hardware.biometrics.fingerprint@2.1-service.rc
+odm/etc/vintf/manifest/manifest_oplus_fingerprint_aidl_v2.xml
 
 # Fingerprint firmware
 odm/vendor/firmware/uff_jv.b00|fbdb5e29bb76e00e8079da11c00dfd21ed54d5f7

@@ -50,8 +50,12 @@ blob_fixups: blob_fixups_user_type = {
         .replace_needed('libalog.so', 'liblog.so'),
     'odm/bin/hw/vendor.oplus.hardware.biometrics.fingerprint@2.1-service_uff': blob_fixup()
         .replace_needed('android.hardware.biometrics.fingerprint-V1-ndk_platform.so', 'android.hardware.biometrics.fingerprint-V2-ndk.so')
-        .add_needed('libshims_aidl_fingerprint_v2.oplus.so'),
-    (
+		.replace_needed('android.hardware.biometrics.common-V1-ndk_platform.so', 'android.hardware.biometrics.common-V2-ndk.so')
+        .replace_needed('vendor.oplus.hardware.commondcs-V1-ndk_platform.so', 'vendor.oplus.hardware.commondcs-V1-ndk.so')
+        .replace_needed('vendor.oplus.hardware.osense.client-V1-ndk_platform.so', 'vendor.oplus.hardware.osense.client-V1-ndk.so')
+		
+        .replace_needed('vendor.oplus.hardware.performance-V1-ndk_platform.so', 'vendor.oplus.hardware.performance-V1-ndk.so'),
+	(
         'odm/lib64/vendor.oplus.hardware.cameraextension-V1-service-impl.so',
         'odm/lib64/libextensionlayer.so',
         'odm/lib64/vendor.oplus.hardware.sendextcamcmd-V1-service-impl.so',

@@ -3,8 +3,6 @@
 
 # Missing Libs
 odm/lib64/libavutil.so|051fc6e33ce365178074b4a3d9aeb74e6df94270
-odm/lib64/vendor.oplus.hardware.commondcs-V1-ndk_platform.so|720d84b2112849af89bd0495767bb03c79a39557
-odm/lib64/vendor.oplus.hardware.performance-V1-ndk_platform.so|af66646b979f26b6869321b6cf5c16f9d13f7cd9
 
 # ACDB
 odm/etc/acdbdata/Audio_Parameter_Version.txt|d2a141cb1c228906c8ebf52f2e9f8a046bd524f8
@@ -1209,12 +1207,10 @@ odm/lib64/libwatermark_photo.so|d0e9c1ffe36f7bffcd103f49122913097f1b6517
 odm/lib64/libwrapper_te.so;FIX_SONAME|22bd134df7d364ef6836d3e253b55e006c5697d4|a05bf91f7058e9ab07aeb6c1631e6239ba226847
 odm/lib64/libyuv2.so|120a7fe2bccfce7b00895c8295f5060c5695e7b5|745a7e72cf4ca6f0c7e7b67f5b4554e2b6459cd6
 odm/lib64/vendor.oplus.hardware.cameraextension-V1-service-impl.so|616317d4c6bd8da7fcb42372af0905554e6b68ce|bc0029450621c8e72900fd72b8e2f209a19561ee
-odm/lib64/vendor.oplus.hardware.cammidasservice-V1-ndk_platform.so|ffabe26e2bd18f98b4656925451d45afa3afaf5e
 odm/lib64/vendor.oplus.hardware.engcamera@1.0.so|9e9705c0290f2a6f51a9f10378e8527c8da47eef
 odm/lib64/vendor.oplus.hardware.extcamera@1.0.so|3eeee741813e11174bff087bece6c5cd0c2c70fd
 odm/lib64/vendor.oplus.hardware.orms@1.0.so|cd1c7c5fff01cb5cabb19c87264ab7b76a1fd83e
 odm/lib64/vendor.oplus.hardware.sendextcamcmd-V1-service-impl.so|b55494e952c704f0a2961bda008ac01f1d62d2ea|d0fa3e7f62990c5070d19ab0862403b19cbb821e
-odm/lib64/vendor.oplus.hardware.sendextcamcmd-V2-ndk.so|f4dc7249193b94f212d60ac8467bbba0e82bfc03
 vendor/bin/hw/vendor.qti.camera.provider@2.7-service_64|415fc8b9e9b0f48ef5680d8a0b055ec90fe1c6a7|b2d14c155b7f77b84d0e487ba26164447b7b9a9f
 vendor/etc/init/vendor.qti.camera.provider@2.7-service_64.rc|c01f36bf777f350886e2e7f46c1fcdcc9affdf32
 vendor/lib64/camera/arcsoft_calibration_uw.bin|d96dfd77dd933f3c6c1e76edbf941bad116c2579
@@ -1423,7 +1419,6 @@ vendor/lib64/libmmcamera_lscv35.so|e373518b1a319a06e2763508edf361cc9d473af3
 vendor/lib64/libmmcamera_mfnr.so|69cd80dd8427351e1001383841e324b197ee326e
 vendor/lib64/libmmcamera_mfnr_t4.so|436c946613f6b9b071803530899998518327c8a9
 vendor/lib64/libmmcamera_pdpc.so|ae21950d6bb85843f8ba29580e1a3ad3b598a29a
-vendor/lib64/libolc_vnd.so;MODULE_SUFFIX=_vendor|8707082e74f020a5351c8f413116f223795efd2f|63f35d2afa8ca4fa3c75b0250a85d7c61a95bcd5
 vendor/lib64/libopencv.so|c629750abff764b3f2533d0142bbf851ed997d8b
 vendor/lib64/libopencv3a.so|0e2e61f916e7136277df34eeb41edd8158ae1e46
 vendor/lib64/libopestriping.so|8e16edfd6ca475b45db44010b328c5b94fb60463
@@ -1438,10 +1433,7 @@ vendor/lib64/libsynx.so|d8784645879985d8df97fbc23b2241364cea1012
 vendor/lib64/libtfestriping.so|fcd912fb3dd19bfd66a98dba96836f58722c43b3
 vendor/lib64/libthreadutils.so|11e201b21bd48610c68d86efeedd1ef1077256ad
 vendor/lib64/libubifocus.so|71b1fc2c887209b726521d9d61547fc928a06b0b
-vendor/lib64/vendor.oplus.hardware.cameraextension-V1-ndk_platform.so|2bde2da24d2a2ac65dd5900a1a3dab8c55ff4bde
-vendor/lib64/vendor.oplus.hardware.cammidasservice-V1-ndk_platform.so;MODULE_SUFFIX=_vendor|ffabe26e2bd18f98b4656925451d45afa3afaf5e
 vendor/lib64/vendor.oplus.hardware.cammidasservice@1.0.so|926548b95414d73bff48efcc075176e93fdc5a41
-vendor/lib64/vendor.oplus.hardware.osense.client-V1-ndk_platform.so|b22043dd38b6247d8f7716873690563557605aff
 vendor/lib64/vendor.oplus.hardware.sendextcamcmd-V2-ndk_platform.so|0117573113e92e2d76d99ba9368e598c4cbb56a6
 vendor/lib64/vendor.qti.hardware.camera.aon@1.0-service-impl.so|00a54f35249d48107cc0717addb7f713e9bdcf4d|2fe76f9d6104f8fd8485fd393705ad2550b59946
 vendor/lib64/vendor.qti.hardware.camera.postproc@1.0-service-impl.so|5dbe2074632c11da88d43a8c15519b2a66fbfae8|d3f329b6a74a264fb9f652f8f2403aa7a9a4d529
@@ -1475,61 +1467,6 @@ vendor/firmware/CAMERA_ICP_170.elf|af4dc2bf91116a78e203d936f4d6dcff3a190b38
 vendor/firmware/CAMERA_ICP_480.elf|0e84c0d91722218e6f23733c616b88ac5c9b1bba
 
 # CVP firmware
-vendor/firmware/evass-lt-21.b00|45ff5328135846c91c6f04b37fd660dd3c2f472d
-vendor/firmware/evass-lt-21.b01|be041d64bdc1cc3c51bbdd7c4ac0971bc69c9b67
-vendor/firmware/evass-lt-21.b02|e5333c5239d065ce6559a12f623076508b065c73
-vendor/firmware/evass-lt-21.b03|25748b0438ade17189720aca4221b4b1d02243aa
-vendor/firmware/evass-lt-21.b04|0705b480fcf58907eb11e9da2554c03d1d89ba0a
-vendor/firmware/evass-lt-21.b05|a00b943325c896f44c500d044322d7ae17e6f314
-vendor/firmware/evass-lt-21.b06|0b403b94f400e8f76ac5f5f18f6957318ec2a582
-vendor/firmware/evass-lt-21.b07|25748b0438ade17189720aca4221b4b1d02243aa
-vendor/firmware/evass-lt-21.b08|3ec259425685c0771603362d53271f2bb617d1de
-vendor/firmware/evass-lt-21.b09|41c791e2373e9510114f0dc2b6702c4b62d7e009
-vendor/firmware/evass-lt-21.b10|da39a3ee5e6b4b0d3255bfef95601890afd80709
-vendor/firmware/evass-lt-21.b11|da39a3ee5e6b4b0d3255bfef95601890afd80709
-vendor/firmware/evass-lt-21.b12|da39a3ee5e6b4b0d3255bfef95601890afd80709
-vendor/firmware/evass-lt-21.b13|da39a3ee5e6b4b0d3255bfef95601890afd80709
-vendor/firmware/evass-lt-21.b14|da39a3ee5e6b4b0d3255bfef95601890afd80709
-vendor/firmware/evass-lt-21.b15|da39a3ee5e6b4b0d3255bfef95601890afd80709
-vendor/firmware/evass-lt-21.b16|da39a3ee5e6b4b0d3255bfef95601890afd80709
-vendor/firmware/evass-lt-21.b17|da39a3ee5e6b4b0d3255bfef95601890afd80709
-vendor/firmware/evass-lt-21.b18|1ceaf73df40e531df3bfb26b4fb7cd95fb7bff1d
-vendor/firmware/evass-lt-21.b19|584b62eb6e3007ed0f20d60ab2cf6b7d8cd07ec1
-vendor/firmware/evass-lt-21.mbn|cd06b72fd060c8c655fc119ccd59cad36f06abff
-vendor/firmware/evass-lt-21.mdt|c199514999114d5b74fb64f655fbed6cc276d87b
-vendor/firmware/evass.b00|7140de8ce22d55c1d0d5d1a225dd78129a84588d
-vendor/firmware/evass.b01|7474fe6a28c72ee8dcc183ea3fd016df56cc512d
-vendor/firmware/evass.b02|25ed4c716c99918229c6e2d15d45f1f1593e7f85
-vendor/firmware/evass.b03|86a5ed4d22759036806d9321f8e509628f64c5b6
-vendor/firmware/evass.b04|031c5fbc90dc8eaec81f072afe066810d144749d
-vendor/firmware/evass.b05|e19854e03b52cc67d7db620f54609b66d1b85f54
-vendor/firmware/evass.b06|0b403b94f400e8f76ac5f5f18f6957318ec2a582
-vendor/firmware/evass.b07|86a5ed4d22759036806d9321f8e509628f64c5b6
-vendor/firmware/evass.b08|a2aef5fda4f1b51322e75c736f7f224da654c5f7
-vendor/firmware/evass.b09|029cee241ec2fb64ffe2592c79bfcf5134cf5c12
-vendor/firmware/evass.b10|da39a3ee5e6b4b0d3255bfef95601890afd80709
-vendor/firmware/evass.b11|da39a3ee5e6b4b0d3255bfef95601890afd80709
-vendor/firmware/evass.b12|da39a3ee5e6b4b0d3255bfef95601890afd80709
-vendor/firmware/evass.b13|da39a3ee5e6b4b0d3255bfef95601890afd80709
-vendor/firmware/evass.b14|da39a3ee5e6b4b0d3255bfef95601890afd80709
-vendor/firmware/evass.b15|da39a3ee5e6b4b0d3255bfef95601890afd80709
-vendor/firmware/evass.b16|da39a3ee5e6b4b0d3255bfef95601890afd80709
-vendor/firmware/evass.b17|da39a3ee5e6b4b0d3255bfef95601890afd80709
-vendor/firmware/evass.b18|1ceaf73df40e531df3bfb26b4fb7cd95fb7bff1d
-vendor/firmware/evass.b19|8482ea45624663c1a53a7218f061bcc5316586f1
-vendor/firmware/evass.mbn|5c4468d7b4b8da7fcbde7e8cbd50e0dc8abf36a6
-vendor/firmware/evass.mdt|62d52cb41ec982f8fd8839ee3ec6d4f7c7b00f9f
-vendor/firmware/evautil64.b00|bc77e57c5c72ab2c26b351a9359218a3b6aa9b40
-vendor/firmware/evautil64.b01|59bf10bf9ec774543a8c091003bed52dcb6bb7e8
-vendor/firmware/evautil64.b02|3dc8148dd469fba30fea6b0e0fbbcc934d9465b0
-vendor/firmware/evautil64.b03|3809e74a8e64b9469fa919eedfbff0789eeb7bcb
-vendor/firmware/evautil64.b04|556a6cd8a03ba29ab21aca6456e9129c620ccd13
-vendor/firmware/evautil64.b05|916c92922919c603ab3a52b8469fc475d484ac44
-vendor/firmware/evautil64.b06|8adcbb6e1bebca10fc6897265414daefdd63e19c
-vendor/firmware/evautil64.b07|3809e74a8e64b9469fa919eedfbff0789eeb7bcb
-vendor/firmware/evautil64.b08|92211b58ff65abd044f8beb46eaf72843551767b
-vendor/firmware/evautil64.mdt|2c6dc89bf28832b3fe1112d3a4b4f3d93b0f3d63
-vendor/firmware/gmu_gen70000.bin|1ac8d9dd3d405f84c915a4562ff72d244e10bcbd
 
 # Fingerprint (service) - from UDON
 odm/bin/hw/vendor.oplus.hardware.biometrics.fingerprint@2.1-service_uff
@@ -1559,13 +1496,6 @@ odm/vendor/firmware/uff_spi.b08|51b7bcce3b5c5dd82b3e3be8997182dc57104e08
 odm/vendor/firmware/uff_spi.mdt|8bd4b4a3700cbb560627847c7af47e25cf4e1804
 
 # Graphics (Adreno firmware)
-vendor/firmware/a730_sqe.fw|920d6db39c8852be3a898d782b58378a39629ec6
-vendor/firmware/a730_zap.b00|28f16046445905a96e7115f5aa8f49748658c437
-vendor/firmware/a730_zap.b01|1234230fde1dfa01822a7c64b200e58fd34dfd86
-vendor/firmware/a730_zap.b02|6975482057012e4e8587f52740593ffb26059df6
-vendor/firmware/a730_zap.elf|fbb176f54c3f9269a53af9dbd844bcc328897cc5
-vendor/firmware/a730_zap.mbn|80128b1979c68c2e5aff3809f994ad0038361941
-vendor/firmware/a730_zap.mdt|3fcf81a0bfd452d5d66a1f984ed11444fcb9c60d
 
 #Whole odm firmware stack
 odm/firmware/cs_press.bin|df351eac97504ffdabb70bb26374bbfabc7af94f
@@ -1638,7 +1568,6 @@ odm/firmware/ufs/SAMSUNG-KLUEG4RHGB-B0E1.bin|bd4ab465fba3841764fa95275b2f0886345
 odm/firmware/ufs/move_target_ufs_fw_to_oplusreserve1.sh|b475fe409081759411a684b98dfe8ba9e2a5db4d
 
 # IPA firmware
-vendor/etc/init/ipa_fws.rc|2ee2a89c1b3e4bdd03506c67774cd0a06022e0f0
 
 # Iris
 odm/etc/inparm/iris7/inParm14.txt|f4a55d6bbd0e20ca12589dd783acb6f982b9ab85
@@ -1681,13 +1610,8 @@ odm/etc/sensor/config/waipio_qrd_ois_system.json|95dd024e9ad4b7e6e588b2bc6a5342f
 odm/etc/sensor/config/waipio_qrd_oplus_smart_prox.json|acaa4a1f16c164bde182179383962d55f5139bef
 odm/etc/sensor/sensor_config.json|6572d28e45ea47b3bbc51516c94c199ea738f780
 odm/etc/sensor/sensor_light_para.json|e6f80cf247c21d9419d2d15a8cb9dc7e654316f3
-vendor/lib64/sensors.ssc.so|c73f24f984df6d6a98ef3bcde9ce8a69402db998|9e947256233525c80f29c842f02a6da9667cf332
 
 # VPU firmware
-vendor/firmware/vpu20_1v.mbn|c346c60498d85dab5e50439b915d2b1769701067
-vendor/firmware/vpu20_1v_unsigned.mbn|0e9fe4b794472a9850209befae0b5b5581e6fda6
-vendor/firmware/vpu20_4v.mbn|d793bf164699b3afcfc56e8b2348dd3bf6c6aa3a
-vendor/firmware/vpu20_4v_unsigned.mbn|c52354927ff53145369f024f6eed809d0ddc458c
 
 # WiFi
 odm/etc/wifi/bdwlan.elf|20998be43cefffa06858c1dea71cf4653e15875c
@@ -1707,6 +1631,4 @@ odm/etc/wifi/qca6490/regdb.bin|b556a23023b1fd5dedf13d26018ddbb4b72e85b1
 odm/vendor/etc/wifi/WCNSS_qcom_cfg.ini|dc9fcba2d9e43c04883f55246dfdae4ebbe55768|581deb664b4c4660d5f217bf173b300e45b9576d
 
 # Keys
-vendor/etc/cacert_location.pem|0789bf799c7e45d352a83e2f79ddb0cea86db85b
-vendor/etc/xtra_root_cert.pem|f55a31ec4d9cf8ce2724acadecf00c779f8767db
 odm/etc/QtiFtmPublicKey.pem|504dc7c52d2dd755d41929bb5ea45a138f173ab6
